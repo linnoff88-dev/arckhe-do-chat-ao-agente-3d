@@ -1,6 +1,6 @@
 # Do Chat ao Agente 3D
 
-[![Do Chat ao Agente 3D](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![Do Chat ao Agente 3D](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -13,14 +13,14 @@ Este repositorio muestra cómo el curso «Do chat ao agente» (Del chat al agent
 
 ## 📖 Guía
 
-Guía completa: **https://linnoff88-dev.github.io/
+Guía completa: **https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
 
 ## ¿Quieres analizar un curso o una página tuya?
 
 Pega este pedido en un chat de IA que pueda abrir enlaces, junto con el enlace o un archivo de tu curso. Para que la IA modifique archivos, usa Claude Code o Codex en la carpeta del proyecto.
 
 ```text
-Lee el proyecto «Do Chat ao Agente 3D» en https://github.com/linnoff88-dev/do-chat-ao-agente-3d (empieza por el README y por FALHAS.md, que está en portugués) y mira la casa en https://eventos.ARCKHÉ AI/arckhe-do-chat-ao-agente-3d/.
+Lee el proyecto «Do Chat ao Agente 3D» en https://github.com/linnoff88-dev/arckhe-do-chat-ao-agente-3d (empieza por el README y por FALHAS.md, que está en portugués) y mira la casa en https://eventos.ARCKHÉ AI/arckhe-do-chat-ao-agente-3d/.
 Usa este proyecto solo como referencia. Luego revisa mi curso o mi página (en el enlace o en el archivo que te envíe; si tienes acceso a una carpeta, revísala) y respóndeme en español sencillo:
 1. ¿Qué podría convertirse aquí en lugares o etapas, cada uno con una señal clara de que está «listo»?
 2. ¿Qué vería cambiar la persona al avanzar?
@@ -73,7 +73,7 @@ La lista completa, con la corrección de cada problema, está en [FALHAS.md](FAL
 El sitio es estático y no requiere una etapa de compilación. Necesitas Python 3 para servir los archivos y un navegador con WebGL para el modo 3D. Sin WebGL, el curso carga en la versión sin 3D.
 
 ```bash
-git clone https://github.com/linnoff88-dev/do-chat-ao-agente-3d.git
+git clone https://github.com/linnoff88-dev/arckhe-do-chat-ao-agente-3d.git
 cd do-chat-ao-agente-3d
 python3 -m http.server 8792
 ```

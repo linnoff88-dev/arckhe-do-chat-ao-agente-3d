@@ -12,15 +12,15 @@
 }
 :root {
   color-scheme: dark;
-  --bg: #0c0c10;
-  --bg2: #14141b;
-  --card: #16161e;
-  --line: #272730;
-  --txt: #e9e9ee;
-  --mut: #9a9aa6;
-  --amb: #facc15;
-  --mel: #f0c070;
-  --tinta: #1a1206;
+  --bg: #0a0a14;
+  --bg2: #14141f;
+  --card: #1a1a2e;
+  --line: #26263a;
+  --txt: #e8e6e0;
+  --mut: #9a97a8;
+  --amb: #6c67bd;
+  --mel: #aa85b1;
+  --tinta: #0a0a14;
   --feito: #b8d9a9;
   --linha-forte: #53535b;
   --capa: #12120f;

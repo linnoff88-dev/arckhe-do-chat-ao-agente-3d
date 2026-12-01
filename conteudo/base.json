@@ -3,7 +3,7 @@
  "geral": {
   "nome": "Do chat ao agente",
   "sub": "Visêo geral da formaçêo",
-  "url": "https://linnoff88-dev.github.io/
+  "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
   "aulas": [
    {
     "num": 1,
@@ -17,7 +17,7 @@
      "Achar o seu ponto de partida",
      "Montar o seu diagnóstico de uma página"
     ],
-    "url": "https://linnoff88-dev.github.io/
+    "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
    },
    {
     "num": 2,
@@ -31,7 +31,7 @@
      "Desfazer qualquer mudança com o Git",
      "Manter chaves fora do texto"
     ],
-    "url": "https://linnoff88-dev.github.io/
+    "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
    },
    {
     "num": 3,
@@ -45,7 +45,7 @@
      "Testar a memória",
      "Escolher entre nuvem e local"
     ],
-    "url": "https://linnoff88-dev.github.io/
+    "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
    },
    {
     "num": 4,
@@ -59,7 +59,7 @@
      "Onde pôr o portêo humano",
      "Medir quantas saíram certas"
     ],
-    "url": "https://linnoff88-dev.github.io/
+    "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
    },
    {
     "num": 5,
@@ -73,7 +73,7 @@
      "As regras do seu nicho",
      "Agenda com portêo"
     ],
-    "url": "https://linnoff88-dev.github.io/
+    "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
    },
    {
     "num": 6,
@@ -87,7 +87,7 @@
      "Rever a jornada inteira em vídeo",
      "Validar o que aprendeu"
     ],
-    "url": "https://linnoff88-dev.github.io/
+    "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
    }
   ],
   "video": {
@@ -95,8 +95,8 @@
    "titulo": "Do chat ao agente: a visêo geral",
    "duracao_s": 147.54,
    "mp4": "https://github.com/linnoff88-dev/jornada-agentes/releases/download/video-v2.0.0/jornada-jornada-ia-16x9.mp4",
-   "vtt": "https://linnoff88-dev.github.io/
-   "pagina": "https://linnoff88-dev.github.io/
+   "vtt": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
+   "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
   }
  },
  "sequencias": [
@@ -113,19 +113,19 @@
      "tag": "Curso · PT · EN · ES",
      "titulo": "Do chat para o terminal",
      "detalhe": "Terminal sem medo, agente instalado da fonte oficial, pasta com regras, cada versêo no Git, chaves fora do texto e a sua página no ar.",
-     "url": "https://linnoff88-dev.github.io/
+     "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
     },
     {
      "tag": "Curso · rápido",
      "titulo": "OSWork Quick",
      "detalhe": "O caminho curto do chat ao agente na sua pasta, em sete aulas.",
-     "url": "https://linnoff88-dev.github.io/
+     "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
     },
     {
      "tag": "Curso · PT · EN · ES",
      "titulo": "OSWork v6.2",
      "detalhe": "Passo a passo para iniciantes, com o cmd do Windows e uma VPS Linux.",
-     "url": "https://linnoff88-dev.github.io/
+     "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
     },
     {
      "tag": "6 exercícios",
@@ -137,7 +137,7 @@
    "curso": {
     "nome": "Do chat para o terminal",
     "sub": "Degrau 1 da formaçêo Do chat ao agente",
-    "url": "https://linnoff88-dev.github.io/
+    "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
     "aulas": [
      {
       "num": 1,
@@ -151,7 +151,7 @@
        "Criar projetos\\meu-primeiro-agente e entrar nela",
        "Ver a mesma pasta no Explorador com explorer ."
       ],
-      "url": "https://linnoff88-dev.github.io/
+      "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
      },
      {
       "num": 2,
@@ -165,7 +165,7 @@
        "Confirmar com --version depois de reabrir o cmd",
        "Entrar pela assinatura e conferir o método, sem expor chave"
       ],
-      "url": "https://linnoff88-dev.github.io/
+      "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
      },
      {
       "num": 3,
@@ -179,7 +179,7 @@
        "README para pessoas, AGENTS.md para o agente",
        "Editar com notepad e conferir com type"
       ],
-      "url": "https://linnoff88-dev.github.io/
+      "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
      },
      {
       "num": 4,
@@ -193,7 +193,7 @@
        "Escrever uma autorizaçêo em cinco partes",
        "Exigir o fechamento: feito, conferido, pendente"
       ],
-      "url": "https://linnoff88-dev.github.io/
+      "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
      },
      {
       "num": 5,
@@ -207,7 +207,7 @@
        "Vazou? Trocar a chave na origem primeiro",
        "A IA precisa do nome da variável, nêo do valor"
       ],
-      "url": "https://linnoff88-dev.github.io/
+      "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
      },
      {
       "num": 6,
@@ -221,7 +221,7 @@
        "Salvar uma versêo com mensagem que diz o que mudou",
        "Voltar um arquivo com git restore e desfazer uma versêo com git revert"
       ],
-      "url": "https://linnoff88-dev.github.io/
+      "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
      },
      {
       "num": 7,
@@ -235,7 +235,7 @@
        "Guardar um procedimento repetido numa Skill",
        "Memória com data e falha com menor correçêo"
       ],
-      "url": "https://linnoff88-dev.github.io/
+      "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
      },
      {
       "num": 8,
@@ -249,7 +249,7 @@
        "Conferir destino, estado, versões e segredos antes de enviar",
        "Entrar na VPS, clonar o projeto e trazer o que mudou"
       ],
-      "url": "https://linnoff88-dev.github.io/
+      "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
      }
     ]
    },
@@ -302,8 +302,8 @@
     "titulo": "Do chat para o terminal",
     "duracao_s": 111.94,
     "mp4": "https://github.com/linnoff88-dev/jornada-agentes/releases/download/video-v2.0.0/jornada-seq1-oswork-16x9.mp4",
-    "vtt": "https://linnoff88-dev.github.io/
-    "pagina": "https://linnoff88-dev.github.io/
+    "vtt": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
+    "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
    }
   },
   {
@@ -319,19 +319,19 @@
      "tag": "Curso · PT · EN · ES",
      "titulo": "O seu Jarvis",
      "detalhe": "As sete peças de um assistente de IA, quem ele é em quatro arquivos de texto, o núcleo construído com testes e ligado no Telegram.",
-     "url": "https://linnoff88-dev.github.io/
+     "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
     },
     {
      "tag": "Projeto · aberto",
      "titulo": "INTELECTO",
      "detalhe": "O assistente pessoal: instalaçêo com ./start.sh e configuraçêo guiada.",
-     "url": "https://linnoff88-dev.github.io/
+     "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
     },
     {
      "tag": "Curso · PT · EN · ES",
      "titulo": "Curso INTELECTO",
      "detalhe": "Como ele pensa, a memória, as ferramentas e como mudar o seu.",
-     "url": "https://linnoff88-dev.github.io/
+     "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
     },
     {
      "tag": "6 exercícios",
@@ -343,7 +343,7 @@
    "curso": {
     "nome": "O seu Jarvis",
     "sub": "Degrau 2 · Do chat ao agente",
-    "url": "https://linnoff88-dev.github.io/
+    "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
     "aulas": [
      {
       "num": 1,
@@ -357,7 +357,7 @@
        "Por que o loop com freio separa um agente de um chatbot",
        "Como os contratos deixam trocar uma peça sem mexer no resto"
       ],
-      "url": "https://linnoff88-dev.github.io/
+      "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
      },
      {
       "num": 2,
@@ -371,7 +371,7 @@
        "Diferença entre um SOUL eficaz e um fraco",
        "Transformar uma vontade vaga num pedido concreto"
       ],
-      "url": "https://linnoff88-dev.github.io/
+      "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
      },
      {
       "num": 3,
@@ -385,7 +385,7 @@
        "Como o canal conversa com o Telegram (long-polling)",
        "Por que o bot precisa aceitar só o dono"
       ],
-      "url": "https://linnoff88-dev.github.io/
+      "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
      },
      {
       "num": 4,
@@ -399,7 +399,7 @@
        "O pedido de construçêo em uma frase",
        "Provar com os testes e com a conversa no terminal"
       ],
-      "url": "https://linnoff88-dev.github.io/
+      "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
      },
      {
       "num": 5,
@@ -413,7 +413,7 @@
        "Categorias e deduplicaçêo",
        "O teste de dois dias"
       ],
-      "url": "https://linnoff88-dev.github.io/
+      "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
      },
      {
       "num": 6,
@@ -427,7 +427,7 @@
        "Montar a tabela tempo × qualidade × custo",
        "Onde a chave da nuvem fica guardada"
       ],
-      "url": "https://linnoff88-dev.github.io/
+      "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
      },
      {
       "num": 7,
@@ -441,7 +441,7 @@
        "Texto de fora que tenta dar ordens",
        "Os três cuidados antes de ligar"
       ],
-      "url": "https://linnoff88-dev.github.io/
+      "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
      },
      {
       "num": 8,
@@ -455,7 +455,7 @@
        "Notebook, reinício automático ou servidor",
        "A lista de tarefas que leva ao degrau 3"
       ],
-      "url": "https://linnoff88-dev.github.io/
+      "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
      }
     ]
    },
@@ -478,7 +478,7 @@
      "id": "s2-e3",
      "titulo": "Construir",
      "minutos": 30,
-     "passos_md": "O INTELECTO nêo tem instalador: você entrega um briefing ao agente e ele constrói o assistente, com testes. Primeiro veja o caminho funcionando no exemplo do repositório (9 testes, sem chave e sem internet):\n\n```bash\ngit clone https://github.com/linnoff88-dev/intelecto.git\ncd intelecto/exemplo-jarvis\npython3 -m unittest discover -s . -p 'test_*.py' -v\npython3 smoke.py\n```\n\n1. Abra a página de comparaçêo do INTELECTO (https://linnoff88-dev.github.io/ marque os ingredientes e exporte o briefing.\n2. Peça ao Claude Code ou ao Codex: \"Construa o meu assistente a partir deste briefing e do doc/intelecto.md, com testes.\"\n3. Use o seu `meu-jarvis.md` para o nome, o jeito de falar e a personalidade. O token do Telegram fica só no `.env`.",
+     "passos_md": "O INTELECTO nêo tem instalador: você entrega um briefing ao agente e ele constrói o assistente, com testes. Primeiro veja o caminho funcionando no exemplo do repositório (9 testes, sem chave e sem internet):\n\n```bash\ngit clone https://github.com/linnoff88-dev/intelecto.git\ncd intelecto/exemplo-jarvis\npython3 -m unittest discover -s . -p 'test_*.py' -v\npython3 smoke.py\n```\n\n1. Abra a página de comparaçêo do INTELECTO (https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/ marque os ingredientes e exporte o briefing.\n2. Peça ao Claude Code ou ao Codex: \"Construa o meu assistente a partir deste briefing e do doc/intelecto.md, com testes.\"\n3. Use o seu `meu-jarvis.md` para o nome, o jeito de falar e a personalidade. O token do Telegram fica só no `.env`.",
      "pronto_quando": "você manda \"oi\" no Telegram e ele responde com o nome e o jeito que você definiu."
     },
     {
@@ -508,8 +508,8 @@
     "titulo": "Crie o seu Jarvis",
     "duracao_s": 93.26,
     "mp4": "https://github.com/linnoff88-dev/jornada-agentes/releases/download/video-v2.0.0/jornada-seq2-jarvis-16x9.mp4",
-    "vtt": "https://linnoff88-dev.github.io/
-    "pagina": "https://linnoff88-dev.github.io/
+    "vtt": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
+    "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
    }
   },
   {
@@ -525,13 +525,13 @@
      "tag": "Curso · PT · EN · ES",
      "titulo": "Filas: dez tarefas e vá dormir",
      "detalhe": "O que entra na fila, a fila caseira, o ARCKHÉccbot instalado e portões antes do que importa.",
-     "url": "https://linnoff88-dev.github.io/
+     "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
     },
     {
      "tag": "Projeto · aberto",
      "titulo": "ARCKHÉccbot",
      "detalhe": "Instalaçêo do zero até o /ping responder no Telegram, e a arquitetura completa.",
-     "url": "https://linnoff88-dev.github.io/
+     "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
     },
     {
      "tag": "5 exercícios",
@@ -543,7 +543,7 @@
    "curso": {
     "nome": "Filas: dez tarefas e vá dormir",
     "sub": "Do chat ao agente · degrau 3",
-    "url": "https://linnoff88-dev.github.io/
+    "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
     "aulas": [
      {
       "num": 1,
@@ -557,7 +557,7 @@
        "Os estados de uma tarefa, do pedido ao resultado",
        "Onde o ARCKHÉccbot entra no degrau 3"
       ],
-      "url": "https://linnoff88-dev.github.io/
+      "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
      },
      {
       "num": 2,
@@ -571,7 +571,7 @@
        "O que nêo deve ir para a fila",
        "A sua fila no papel, com dez linhas"
       ],
-      "url": "https://linnoff88-dev.github.io/
+      "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
      },
      {
       "num": 3,
@@ -585,7 +585,7 @@
        "O script linha por linha",
        "Trocar o motor: claude ou codex"
       ],
-      "url": "https://linnoff88-dev.github.io/
+      "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
      },
      {
       "num": 4,
@@ -599,7 +599,7 @@
        "Token, allowlist e o modo pareamento",
        "Subir na mêo e depois como serviço"
       ],
-      "url": "https://linnoff88-dev.github.io/
+      "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
      },
      {
       "num": 5,
@@ -613,7 +613,7 @@
        "Acompanhar com /fila, /jobs e /status",
        "O que nêo fazer com o lote rodando"
       ],
-      "url": "https://linnoff88-dev.github.io/
+      "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
      },
      {
       "num": 6,
@@ -627,7 +627,7 @@
        "Aprovar, reprovar com correçêo, refazer ou cancelar",
        "Ensaiar com | sombra antes de gastar"
       ],
-      "url": "https://linnoff88-dev.github.io/
+      "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
      },
      {
       "num": 7,
@@ -641,7 +641,7 @@
        "Da falha para uma regra no AGENTS.md ou no prompt",
        "O seu plano para completar o degrau"
       ],
-      "url": "https://linnoff88-dev.github.io/
+      "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
      }
     ]
    },
@@ -687,8 +687,8 @@
     "titulo": "Dez tarefas e vá dormir",
     "duracao_s": 92.82,
     "mp4": "https://github.com/linnoff88-dev/jornada-agentes/releases/download/video-v2.0.0/jornada-seq3-filas-16x9.mp4",
-    "vtt": "https://linnoff88-dev.github.io/
-    "pagina": "https://linnoff88-dev.github.io/
+    "vtt": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
+    "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
    }
   },
   {
@@ -704,49 +704,49 @@
      "tag": "Curso · PT · EN · ES",
      "titulo": "Redes no automático",
      "detalhe": "Reel em 7 etapas, vídeos por público e o canal do seu nicho que confere cada número e só publica o que você aprovou.",
-     "url": "https://linnoff88-dev.github.io/
+     "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
     },
     {
      "tag": "Reel · 7 etapas",
      "titulo": "r7e (reel7etapas)",
      "detalhe": "Gancho, desejo, medo, facilidade, descoberta, benefício e comentário, com portões de qualidade.",
-     "url": "https://linnoff88-dev.github.io/
+     "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
     },
     {
      "tag": "Divulgaçêo · avatar",
      "titulo": "promoavatar",
      "detalhe": "Um vídeo por público, 12 públicos, com portêo humano no meio.",
-     "url": "https://linnoff88-dev.github.io/
+     "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
     },
     {
      "tag": "Divulgaçêo · 3 por público",
      "titulo": "promoavatar3",
      "detalhe": "Alcance, autoridade e promocional para o mesmo público.",
-     "url": "https://linnoff88-dev.github.io/
+     "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
     },
     {
      "tag": "xviral · finanças",
      "titulo": "finviral",
      "detalhe": "Radar de finanças: diário de madrugada e um longo no fim de semana.",
-     "url": "https://linnoff88-dev.github.io/
+     "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
     },
     {
      "tag": "xviral · saúde",
      "titulo": "saudeviral",
      "detalhe": "O que os maiores de saúde disseram, com carimbo \"sem consenso\" quando é o caso.",
-     "url": "https://linnoff88-dev.github.io/
+     "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
     },
     {
      "tag": "xviral · direito",
      "titulo": "advviral",
      "detalhe": "Direitos do consumidor, previdência, trabalho e família, sempre relatado e atribuído.",
-     "url": "https://linnoff88-dev.github.io/
+     "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
     }
    ],
    "curso": {
     "nome": "Redes no automático",
     "sub": "Do chat ao agente · degrau 4 completo",
-    "url": "https://linnoff88-dev.github.io/
+    "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
     "aulas": [
      {
       "num": 1,
@@ -760,7 +760,7 @@
        "Por que fila e portêo vêm antes da automaçêo",
        "A ficha do seu canal"
       ],
-      "url": "https://linnoff88-dev.github.io/
+      "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
      },
      {
       "num": 2,
@@ -774,7 +774,7 @@
        "As regras da fala: tamanho, números por extenso, CTA",
        "O que os quatro lotes ensinaram"
       ],
-      "url": "https://linnoff88-dev.github.io/
+      "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
      },
      {
       "num": 3,
@@ -788,7 +788,7 @@
        "Como finanças, saúde e direito resolveram cada uma",
        "Como uma recusa vira regra nova"
       ],
-      "url": "https://linnoff88-dev.github.io/
+      "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
      },
      {
       "num": 4,
@@ -802,7 +802,7 @@
        "O que é um trecho literal (e o que nêo é)",
        "Um conferidor de 15 linhas, como o checar.py"
       ],
-      "url": "https://linnoff88-dev.github.io/
+      "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
      },
      {
       "num": 5,
@@ -816,7 +816,7 @@
        "O pedido ao agente, pronto para copiar",
        "A lista do que reprova um roteiro"
       ],
-      "url": "https://linnoff88-dev.github.io/
+      "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
      },
      {
       "num": 6,
@@ -830,7 +830,7 @@
        "Os dois portões: antes do avatar e antes do render",
        "Por que o título do vídeo é um contrato"
       ],
-      "url": "https://linnoff88-dev.github.io/
+      "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
      },
      {
       "num": 7,
@@ -844,7 +844,7 @@
        "As três mensagens: vídeo, sem pauta, falhou",
        "A semana com portêo e quando tirá-lo"
       ],
-      "url": "https://linnoff88-dev.github.io/
+      "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
      },
      {
       "num": 8,
@@ -858,7 +858,7 @@
        "O que prova cada etapa",
        "Onde este degrau se encaixa na formaçêo"
       ],
-      "url": "https://linnoff88-dev.github.io/
+      "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
      }
     ]
    },
@@ -911,8 +911,8 @@
     "titulo": "Redes no automático",
     "duracao_s": 101.86,
     "mp4": "https://github.com/linnoff88-dev/jornada-agentes/releases/download/video-v2.0.0/jornada-seq4-redes-16x9.mp4",
-    "vtt": "https://linnoff88-dev.github.io/
-    "pagina": "https://linnoff88-dev.github.io/
+    "vtt": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
+    "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
    }
   }
  ],
@@ -924,31 +924,31 @@
   "https://github.com/linnoff88-dev/jornada-agentes/blob/main/exercicios/04-redes.md",
   "https://ARCKHÉ AI/",
   "https://ARCKHÉ.pro/",
-  "https://linnoff88-dev.github.io/
-  "https://linnoff88-dev.github.io/
-  "https://linnoff88-dev.github.io/
-  "https://linnoff88-dev.github.io/
-  "https://linnoff88-dev.github.io/
-  "https://linnoff88-dev.github.io/
-  "https://linnoff88-dev.github.io/
-  "https://linnoff88-dev.github.io/
-  "https://linnoff88-dev.github.io/
-  "https://linnoff88-dev.github.io/
-  "https://linnoff88-dev.github.io/
-  "https://linnoff88-dev.github.io/
-  "https://linnoff88-dev.github.io/
-  "https://linnoff88-dev.github.io/
-  "https://linnoff88-dev.github.io/
-  "https://linnoff88-dev.github.io/
-  "https://linnoff88-dev.github.io/
-  "https://linnoff88-dev.github.io/
-  "https://linnoff88-dev.github.io/
-  "https://linnoff88-dev.github.io/
-  "https://linnoff88-dev.github.io/
-  "https://linnoff88-dev.github.io/
-  "https://linnoff88-dev.github.io/
-  "https://linnoff88-dev.github.io/
-  "https://linnoff88-dev.github.io/
+  "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
+  "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
+  "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
+  "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
+  "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
+  "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
+  "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
+  "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
+  "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
+  "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
+  "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
+  "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
+  "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
+  "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
+  "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
+  "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
+  "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
+  "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
+  "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
+  "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
+  "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
+  "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
+  "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
+  "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
+  "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
   "https://t.me/apoioARCKHÉ",
   "https://www.youtube.com/shorts/FSf-jUT_n6U",
   "https://www.youtube.com/shorts/V92t50ceCRg",

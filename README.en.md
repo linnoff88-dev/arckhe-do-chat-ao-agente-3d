@@ -1,6 +1,6 @@
 # Do Chat ao Agente 3D
 
-[![Do Chat ao Agente 3D](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![Do Chat ao Agente 3D](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -13,14 +13,14 @@ This repository shows how the “Do chat ao agente” course (From chat to agent
 
 ## 📖 Guide
 
-Complete guide: **https://linnoff88-dev.github.io/
+Complete guide: **https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
 
 ## Want to analyze your course or page?
 
 Paste this request into an AI chat that can open links, along with a link to your course or a file. To have the AI change files, use Claude Code or Codex in the project folder.
 
 ```text
-Read the "Do Chat ao Agente 3D" project at https://github.com/linnoff88-dev/do-chat-ao-agente-3d (start with the README and FALHAS.md, which is in Portuguese) and view the house at https://eventos.ARCKHÉ AI/arckhe-do-chat-ao-agente-3d/.
+Read the "Do Chat ao Agente 3D" project at https://github.com/linnoff88-dev/arckhe-do-chat-ao-agente-3d (start with the README and FALHAS.md, which is in Portuguese) and view the house at https://eventos.ARCKHÉ AI/arckhe-do-chat-ao-agente-3d/.
 Use this project only as a reference. Then look at my course or page (at the link or in the file I send; if you can access a folder, look there) and reply in simple English:
 1. What here could become places or steps, with a clear sign that each is "done"?
 2. What would the person see change as they move forward?
@@ -73,7 +73,7 @@ The full list, with the fix for each item, is in [FALHAS.md](FALHAS.md) (in Port
 The site is static and has no build step. You need Python 3 to serve the files and a browser with WebGL for 3D mode. Without WebGL, the course loads in the version without 3D.
 
 ```bash
-git clone https://github.com/linnoff88-dev/do-chat-ao-agente-3d.git
+git clone https://github.com/linnoff88-dev/arckhe-do-chat-ao-agente-3d.git
 cd do-chat-ao-agente-3d
 python3 -m http.server 8792
 ```

@@ -1,45 +1,46 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Do Chat ao Agente 3D: como um curso virou uma casa, com os erros à mostra</title>
 <meta name="description" content="Veja como o curso Do chat ao agente virou uma casa 3D no navegador: quem fez o quê, o que deu errado, o que foi medido e o que ainda falta.">
 <meta property="og:title" content="Do Chat ao Agente 3D: como um curso virou uma casa">
 <meta property="og:description" content="Os pedidos, as revisões, os erros e os números de um curso construído em 3D com Codex e Claude Code.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/
-<link rel="canonical" href="https://linnoff88-dev.github.io/
-<meta property="og:image" content="https://linnoff88-dev.github.io/
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
+<link rel="canonical" href="https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
-    --fill:#FACC15; --tint:rgba(250,204,21,.12); --ok:#7CE0C6; --bad:#F0918A;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+    --fill:#6C67BD; --tint:rgba(250,204,21,.12); --ok:#6C67BD; --bad:#F0918A;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
-    --fill:#FACC15; --tint:#FEF9C3; --ok:#0E6B55; --bad:#A83426;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
+    --fill:#6C67BD; --tint:#6C67BD; --ok:#0E6B55; --bad:#A83426;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   body.light pre .c{color:#8a8a98}
-  body.light pre .k{color:#f0c070}
+  body.light pre .k{color:#aa85b1}
   body.light nav{background:rgba(246,247,249,.85)}
-  body.light .amb{color:var(--txt);background:linear-gradient(transparent 55%,#FACC15 55%)}
+  body.light .amb{color:var(--txt);background:linear-gradient(transparent 55%,#6C67BD 55%)}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
   h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}
   a{color:var(--amb);text-decoration:none}
-  body.light main a:not(.btn),body.light footer a{color:#854d0e;text-decoration:underline;text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light main a:not(.btn),body.light footer a{color:#6C67BD;text-decoration:underline;text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   code,pre{font-family:"JetBrains Mono",monospace}
   p code,li code,td code{font-size:.9em;background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:.05em .35em}
   .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
@@ -61,7 +62,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:var(--tint)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--fill);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--fill);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   nav .links a.sec{white-space:nowrap}
   @media(max-width:1360px){nav .links a.opt{display:none}}
@@ -96,7 +97,7 @@
   pre .c{color:#7d7d8a} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:28px}
   .step>div{min-width:0}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--fill);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--fill);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .5em}
   .quem{display:inline-block;font-family:Sora;font-size:.75rem;letter-spacing:.06em;color:var(--txt);background:var(--tint);border:1px solid var(--line);border-radius:999px;padding:.1em .7em;margin-left:.5em;vertical-align:middle;font-weight:600}
@@ -130,10 +131,10 @@
   .card ul{margin:8px 0 0;padding-left:20px}.card li{margin:5px 0}
   /* prova */
   .prova{background:var(--card);border:1px solid var(--amb);border-radius:16px;padding:26px 26px 22px;margin-top:6px}
-  body.light .prova{border-color:#EAB308}
+  body.light .prova{border-color:#6C67BD}
   .tl{list-style:none;margin:0;padding:0;counter-reset:t}
   .tl li{position:relative;padding:0 0 18px 48px;counter-increment:t}
-  .tl li::before{content:counter(t);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:10px;background:var(--fill);color:#1a1206;font:800 .95rem/32px Sora,sans-serif;text-align:center}
+  .tl li::before{content:counter(t);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:10px;background:var(--fill);color:#0a0a14;font:800 .95rem/32px Sora,sans-serif;text-align:center}
   .tl li::after{content:"";position:absolute;left:15px;top:36px;bottom:4px;width:2px;background:var(--line)}
   .tl li:last-child::after{display:none}
   .tl b{font-family:Sora}
@@ -181,7 +182,7 @@
     <a class="sec" href="#comecar">Como começar</a>
     <span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button>
-    <a class="btn ghost" href="https://github.com/linnoff88-dev/do-chat-ao-agente-3d" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-do-chat-ao-agente-3d" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -199,7 +200,7 @@
       </div>
       <p class="mut" style="font-size:.9rem;margin:14px 0 0;max-width:48ch">Entrar é grátis. Os exercícios do curso pedem computador e assinatura do Claude ou do ChatGPT. Analisar o seu curso nêo exige programar. Construir uma casa assim exige aprender a usar agentes ou ter ajuda técnica.</p>
     </div>
-    <figure><img src="assets/banner.jpg" alt="Um curso que virou casa: veja como foi construída, com os erros à mostra"><figcaption style="padding:10px 14px;font-size:.88rem;color:var(--mut)">Arte de divulgaçêo, nêo a casa real. A casa real aparece na seçêo O ganho.</figcaption></figure>
+    <figure><img src="../capa/capa.png" alt="Um curso que virou casa: veja como foi construída, com os erros à mostra"><figcaption style="padding:10px 14px;font-size:.88rem;color:var(--mut)">Arte de divulgaçêo, nêo a casa real. A casa real aparece na seçêo O ganho.</figcaption></figure>
   </div>
 </header>
 
@@ -207,7 +208,7 @@
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">Em uma frase</span>
   <p><strong>Este projeto mostra como o curso "Do chat ao agente" virou uma casa 3D de pedra e madeira, que abre no navegador.</strong> O curso ensina a passar do chat para agentes, IAs que executam tarefas no computador. Ele tem 37 aulas e 23 exercícios, com uma visêo geral e 4 partes. Este guia serve para quem cria cursos ou páginas e quer ver um trabalho assim por dentro: os pedidos feitos às IAs, os erros e os números medidos. Para ler, basta o navegador. O curso é grátis, mas os exercícios pedem computador e assinatura do Claude ou do ChatGPT, e alguns usam o terminal, a janela onde se digitam comandos.</p>
-  <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/banner-grade.jpg" alt="O pedido, quem fez o quê, o que deu errado, as revisões, o que ainda falta e o seu projeto" loading="lazy" style="width:100%;display:block"><figcaption style="padding:10px 14px;font-size:.88rem;color:var(--mut)">Arte de divulgaçêo, nêo a casa real.</figcaption></figure>
+  <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/../capa/capa.png" alt="O pedido, quem fez o quê, o que deu errado, as revisões, o que ainda falta e o seu projeto" loading="lazy" style="width:100%;display:block"><figcaption style="padding:10px 14px;font-size:.88rem;color:var(--mut)">Arte de divulgaçêo, nêo a casa real.</figcaption></figure>
 </div></section>
 
 <!-- VIDEO: entra o explicavideo do projeto quando publicado -->
@@ -321,12 +322,12 @@
   <h2>Leve a análise para <span class="amb">o seu curso</span></h2>
   <p class="sub">A análise você faz sem programar e sem instalar nada. Construir uma casa assim é outra etapa: pede aprender a usar agentes no computador ou ter ajuda técnica.</p>
   <div class="grid g3">
-    <div class="card"><h3>1. Abra a sua IA</h3><p>Use um chat de IA que consiga abrir links. Se ele nêo abrir o GitHub, copie a parte "Como foi construído" da <a href="https://github.com/linnoff88-dev/do-chat-ao-agente-3d#como-foi-construído" target="_blank" rel="noopener">página do projeto</a> e cole junto.</p></div>
+    <div class="card"><h3>1. Abra a sua IA</h3><p>Use um chat de IA que consiga abrir links. Se ele nêo abrir o GitHub, copie a parte "Como foi construído" da <a href="https://github.com/linnoff88-dev/arckhe-do-chat-ao-agente-3d#como-foi-construído" target="_blank" rel="noopener">página do projeto</a> e cole junto.</p></div>
     <div class="card"><h3>2. Cole o pedido</h3><p>Junte o link do curso ou um arquivo dele, como PDF ou apresentaçêo.</p></div>
     <div class="card"><h3>3. Decida</h3><p>Leia o plano e diga sim só ao que fizer sentido.</p></div>
   </div>
   <div class="pedido" style="position:relative;margin-top:16px">
-<pre id="pedidoTxt" style="white-space:pre-wrap">Leia o projeto "Do Chat ao Agente 3D" em https://github.com/linnoff88-dev/do-chat-ao-agente-3d (comece pelo README e por FALHAS.md) e veja a casa em https://eventos.ARCKHÉ AI/arckhe-do-chat-ao-agente-3d/.
+<pre id="pedidoTxt" style="white-space:pre-wrap">Leia o projeto "Do Chat ao Agente 3D" em https://github.com/linnoff88-dev/arckhe-do-chat-ao-agente-3d (comece pelo README e por FALHAS.md) e veja a casa em https://eventos.ARCKHÉ AI/arckhe-do-chat-ao-agente-3d/.
 Use esse projeto só como referência. Depois olhe o meu curso ou a minha página (no link ou no arquivo que eu enviar; se você tiver acesso a uma pasta, nela) e me responda em português simples:
 1. O que aqui poderia virar lugares ou etapas, com um sinal claro de "pronto"?
 2. O que a pessoa veria mudar quando avança?
@@ -335,7 +336,7 @@ Use esse projeto só como referência. Depois olhe o meu curso ou a minha págin
 Nêo mude nada ainda. Mostre o plano e espere eu dizer sim.</pre>
     <button class="btn" id="copiarPedido" style="margin-top:10px;border:0;cursor:pointer">Copiar o pedido</button>
   </div>
-  <div class="card" style="margin-top:16px"><h3>🛠️ Quer a parte técnica?</h3><p>Os arquivos, os testes e o passo a passo completo estêo na página inicial do projeto no GitHub.</p><p><a class="btn ghost" href="https://github.com/linnoff88-dev/do-chat-ao-agente-3d#instalaçêo-técnica" target="_blank" rel="noopener">Ver a parte técnica</a></p></div>
+  <div class="card" style="margin-top:16px"><h3>🛠️ Quer a parte técnica?</h3><p>Os arquivos, os testes e o passo a passo completo estêo na página inicial do projeto no GitHub.</p><p><a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-do-chat-ao-agente-3d#instalaçêo-técnica" target="_blank" rel="noopener">Ver a parte técnica</a></p></div>
 </div></section>
 
 <section id="faq"><div class="wrap">
@@ -359,7 +360,7 @@ Nêo mude nada ainda. Mostre o plano e espere eu dizer sim.</pre>
   <div class="wrap">
     <div class="pill">Navegador</div><div class="pill">3D</div><div class="pill">Codex</div><div class="pill">Claude Code</div>
     <p style="margin-top:18px">Do Chat ao Agente 3D · grátis no ARCKHÉ AI, direto na internet ·
-      <a href="https://github.com/linnoff88-dev/do-chat-ao-agente-3d">linnoff88-dev/do-chat-ao-agente-3d</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-do-chat-ao-agente-3d">linnoff88-dev/do-chat-ao-agente-3d</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>

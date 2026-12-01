@@ -61,7 +61,7 @@ Conferir sempre com captura: 0 feitas nêo pode parecer concluído.
 ## Direçêo de arte
 Fotorrealismo possível em tempo real: PBR, sombras suaves, tone mapping ACES, cor sRGB, reflexo do vale no vidro e no piso, ambient occlusion falso nos encontros, partículas discretas de poeira na luz do sol. Câmera na altura dos olhos, 1,62 m, movimento com inércia suave. Entrada com um travelling curto até a sala. Som: nenhum.
 
-Interface: linha 2 do `DESIGN.md`. Fundo `#0c0c10`, cartêo `#16161e`, borda `#272730`, texto `#e9e9ee`, secundário `#9a9aa6`, acento `#FACC15`, letra de botêo `#1a1206`, raio 10 e 14 px, títulos Sora, corpo Inter, cor só por variável CSS. Logo em `marca/`: um só por tela.
+Interface: linha 2 do `DESIGN.md`. Fundo `#0a0a14`, cartêo `#1a1a2e`, borda `#26263a`, texto `#e8e6e0`, secundário `#9a97a8`, acento `#FACC15`, letra de botêo `#1a1206`, raio 10 e 14 px, títulos Sora, corpo Inter, cor só por variável CSS. Logo em `marca/`: um só por tela.
 
 ## Acessibilidade e desempenho
 Teclado em todo painel, foco visível, `aria-label`, `prefers-reduced-motion`, sem rolagem horizontal, `devicePixelRatio` até 2, níveis de qualidade automáticos (sombras e reflexos caem no celular), 45+ fps em desktop comum, texturas de até 2048 px, total de `assets/` até 25 MB, carregamento com progresso real.
