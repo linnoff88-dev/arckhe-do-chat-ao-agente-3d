@@ -8,8 +8,8 @@
 
 Este repositorio muestra cómo el curso «Do chat ao agente» (Del chat al agente) se convirtió en una casa 3D de piedra y madera que carga en el navegador. Es útil para quienes crean cursos o páginas y quieren ver un proyecto así por dentro. Aquí encuentras los pedidos hechos a las IA, las respuestas, las pruebas, las revisiones, los errores y las cifras medidas. El curso tiene 4 estaciones, 37 clases y 23 ejercicios. Cada secuencia completada ilumina un escalón y, al completar las 4, la puerta amarilla se abre hacia la terraza. También hay una versión sin 3D.
 
-- **Entrar en la casa:** https://eventos.ARCKHÉ AI/do-chat-ao-agente-3d/
-- **Cómo se hizo, en el sitio:** https://eventos.ARCKHÉ AI/do-chat-ao-agente-3d/processo/
+- **Entrar en la casa:** https://eventos.ARCKHÉ AI/arckhe-do-chat-ao-agente-3d/
+- **Cómo se hizo, en el sitio:** https://eventos.ARCKHÉ AI/arckhe-do-chat-ao-agente-3d/processo/
 
 ## 📖 Guía
 
@@ -20,7 +20,7 @@ Guía completa: **https://linnoff88-dev.github.io/
 Pega este pedido en un chat de IA que pueda abrir enlaces, junto con el enlace o un archivo de tu curso. Para que la IA modifique archivos, usa Claude Code o Codex en la carpeta del proyecto.
 
 ```text
-Lee el proyecto «Do Chat ao Agente 3D» en https://github.com/linnoff88-dev/do-chat-ao-agente-3d (empieza por el README y por FALHAS.md, que está en portugués) y mira la casa en https://eventos.ARCKHÉ AI/do-chat-ao-agente-3d/.
+Lee el proyecto «Do Chat ao Agente 3D» en https://github.com/linnoff88-dev/do-chat-ao-agente-3d (empieza por el README y por FALHAS.md, que está en portugués) y mira la casa en https://eventos.ARCKHÉ AI/arckhe-do-chat-ao-agente-3d/.
 Usa este proyecto solo como referencia. Luego revisa mi curso o mi página (en el enlace o en el archivo que te envíe; si tienes acceso a una carpeta, revísala) y respóndeme en español sencillo:
 1. ¿Qué podría convertirse aquí en lugares o etapas, cada uno con una señal clara de que está «listo»?
 2. ¿Qué vería cambiar la persona al avanzar?

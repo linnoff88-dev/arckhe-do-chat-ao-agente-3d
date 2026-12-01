@@ -1,8 +1,8 @@
 # Do Chat ao Agente 3D
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -14,8 +14,8 @@
 
 Este repositêÂ³rio mostra como o curso "Do chat ao agente" virou uma casa 3D de pedra e madeira, aberta no navegador. Serve para quem cria cursos ou pêÂ¡ginas e quer ver um projeto assim por dentro. VocêÂª encontra os pedidos feitos êÂ s IAs, as respostas, os testes, as revisêÂµes, os erros e os nêÂºmeros medidos. O curso tem 4 estaêÂ§êÂµes, 37 aulas e 23 exercêÂ­cios. Cada sequêÂªncia concluêÂ­da acende um degrau e, com as 4, a porta amarela abre para o terraêÂ§o. HêÂ¡ tambêÂ©m uma versêÂ£o sem 3D.
 
-- **Entrar na casa:** https://eventos.ARCKHê AI/do-chat-ao-agente-3d/
-- **Como foi feito, no site:** https://eventos.ARCKHê AI/do-chat-ao-agente-3d/processo/
+- **Entrar na casa:** https://eventos.ARCKHê AI/arckhe-do-chat-ao-agente-3d/
+- **Como foi feito, no site:** https://eventos.ARCKHê AI/arckhe-do-chat-ao-agente-3d/processo/
 
 ## ê°Å¸ââ Guia
 
@@ -26,7 +26,7 @@ Guia completo: **https://linnoff88-dev.github.io/
 Cole este pedido em um chat de IA que consiga abrir links, junto com o link ou um arquivo do seu curso. Para a IA alterar arquivos, use o Claude Code ou o Codex na pasta do projeto.
 
 ```text
-Leia o projeto "Do Chat ao Agente 3D" em https://github.com/linnoff88-dev/do-chat-ao-agente-3d (comece pelo README e por FALHAS.md) e veja a casa em https://eventos.ARCKHê AI/do-chat-ao-agente-3d/.
+Leia o projeto "Do Chat ao Agente 3D" em https://github.com/linnoff88-dev/do-chat-ao-agente-3d (comece pelo README e por FALHAS.md) e veja a casa em https://eventos.ARCKHê AI/arckhe-do-chat-ao-agente-3d/.
 Use esse projeto sêÂ³ como referêÂªncia. Depois olhe o meu curso ou a minha pêÂ¡gina (no link ou no arquivo que eu enviar; se vocêÂª tiver acesso a uma pasta, nela) e me responda em portuguêÂªs simples:
 1. O que aqui poderia virar lugares ou etapas, com um sinal claro de "pronto"?
 2. O que a pessoa veria mudar quando avanêÂ§a?
@@ -150,6 +150,6 @@ O validador aceita uma lista opcional de termos proibidos em `tools/termos-fora.
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
