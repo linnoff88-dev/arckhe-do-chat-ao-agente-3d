@@ -1,70 +1,35 @@
-<!doctype html>
-<html lang="pt-BR">
-  <head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Como a casa foi feita · Do chat ao agente</title>
-    <link rel="stylesheet" href="../src/estilo.css" />
-  <style>
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-</style>
-</head>
-  <body>
-    <header class="cabecalho">
-      <div class="marca">
-        <img src="../marca/logo-ARCKHÉ AI-horizontal.png" alt="ARCKHÉ AI" /><span>Do chat ao agente</span>
-      </div>
-      <nav><a href="../index.html">Abrir o curso</a></nav>
-    </header>
-    <main class="pagina-leitura">
-      <nav class="sumario" aria-label="Nesta página">
-        <a href="#passos">Passos</a><a href="#rodadas">Rodadas registradas</a>
-      </nav>
-      <article class="capitulo">
-        <h1 id="passos">Como a casa foi feita</h1>
-        <ol>
-          <li>Reunimos a página do curso, as aulas e os exercícios em uma base comum às duas versões.</li>
-          <li>As referências da serra orientaram a pedra, o forro de madeira, a vista e a luz que entra pelas janelas.</li>
-          <li>Cada sequência ganhou um lugar na sala. O notebook apresenta o Terminal, o celular apresenta Jarvis, o quadro reúne as Filas e as três telas apresentam Redes.</li>
-          <li>Ligamos os exercícios às luzes das estações, aos quatro degraus e à porta do terraço.</li>
-          <li>As capturas e a revisêo do percurso orientaram os ajustes de navegaçêo, leitura e enquadramento.</li>
-        </ol>
-        <h2 id="rodadas">Rodadas registradas</h2>
-        <div class="rolar-tabela" tabindex="0" aria-label="Medições por rodada">
-          <table><thead><tr><th scope="col">Rodada</th><th scope="col">Tempo</th><th scope="col">O que fizemos</th></tr></thead>
-          <tbody id="medicoes"></tbody></table>
-        </div>
-        <p id="erro-medicoes" role="status"></p>
-      </article>
-    </main>
-    <script type="module">
+<!doctype html> <html lang="pt-BR"> <head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <link rel="icon" href="/capa/favicon.ico" type="image/x-icon"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <title>Como a casa foi feita · Do chat ao agente</title> <link rel="stylesheet" href="../src/estilo.css"> <style>@media (max-width:768px){body{font-size:15px}.container,.maxw,.wrap{padding:0 1rem}h1{font-size:1.8rem}h2{font-size:1.4rem}h3{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.menu,.nav{flex-wrap:wrap}.btn,.cta{width:100%;text-align:center}.banner,.hero{padding:2rem 1rem}table{display:block;overflow-x:auto}pre{font-size:.8rem;overflow-x:auto}img,video{max-width:100%;height:auto}}@media (max-width:480px){body{font-size:14px}h1{font-size:1.5rem}h2{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.btn,.cta{padding:.7rem 1rem}}@media (min-width:1200px){.container,.wrap{max-width:1100px;margin:0 auto}}</style> </head> <body><div class="rc-panel" role="region" aria-label="Ajustes de leitura" translate="no"><div class="rc-group" role="group" aria-label="Tema"><button type="button" class="rc-btn" data-arckhe-set-theme="papel">Papel</button><button type="button" class="rc-btn" data-arckhe-set-theme="sepia">Sepia</button><button type="button" class="rc-btn" data-arckhe-set-theme="escuro">Escuro</button></div> <div class="rc-group" role="group" aria-label="Fonte"><button type="button" class="rc-btn" data-arckhe-set-font="serif">Serif</button><button type="button" class="rc-btn" data-arckhe-set-font="sans">Sans</button><button type="button" class="rc-btn" data-arckhe-set-font="hyperlegible" title="Atkinson Hyperlegible — legibilidade máxima">Aa↹</button></div> <div class="rc-group" role="group" aria-label="Tamanho do texto"><button type="button" class="rc-btn" data-arckhe-set-fontscale="100">A</button><button type="button" class="rc-btn" data-arckhe-set-fontscale="112">A+</button><button type="button" class="rc-btn" data-arckhe-set-fontscale="125">A++</button></div> <div class="rc-group" role="group" aria-label="Largura da linha"><button type="button" class="rc-btn" data-arckhe-set-linewidth="62">Estreito</button><button type="button" class="rc-btn" data-arckhe-set-linewidth="66">Medio</button><button type="button" class="rc-btn" data-arckhe-set-linewidth="70">Largo</button></div></div> <header class="cabecalho"> <div class="marca"> <img src="../marca/logo-ARCKHÉ AI-horizontal.png" alt="ARCKHÉ AI"><span>Do chat ao agente</span> </div> <nav><a href="../index.html">Abrir o curso</a></nav> </header> <main class="pagina-leitura"> <nav class="sumario" aria-label="Nesta página"> <a href="#passos">Passos</a><a href="#rodadas">Rodadas registradas</a> </nav> <article class="capitulo"> <h1 id="passos">Como a casa foi feita</h1> <ol> <li>Reunimos a página do curso, as aulas e os exercícios em uma base comum às duas versões.</li> <li>As referências da serra orientaram a pedra, o forro de madeira, a vista e a luz que entra pelas janelas.</li> <li>Cada sequência ganhou um lugar na sala. O notebook apresenta o Terminal, o celular apresenta Jarvis, o quadro reúne as Filas e as três telas apresentam Redes.</li> <li>Ligamos os exercícios às luzes das estações, aos quatro degraus e à porta do terraço.</li> <li>As capturas e a revisão do percurso orientaram os ajustes de navegação, leitura e enquadramento.</li> </ol> <h2 id="rodadas">Rodadas registradas</h2> <div class="rolar-tabela" tabindex="0" aria-label="Medições por rodada"> <table><thead><tr><th scope="col">Rodada</th><th scope="col">Tempo</th><th scope="col">O que fizemos</th></tr></thead> <tbody id="medicoes"></tbody></table> </div> <p id="erro-medicoes" role="status"></p> </article> </main> <script type="module"> try {
         const resposta = await fetch('./dados.json');
         if (!resposta.ok) throw new Error();
         const { rodadas } = await resposta.json();
@@ -73,10 +38,10 @@
           '00-ambiente': 'Criamos a paisagem do vale e as texturas da casa.',
           '00b-vista': 'Montamos a vista de 360° que aparece pelas janelas.',
           '01-conteudo': 'Organizamos o curso em quatro estações e escrevemos o percurso até o terraço.',
-          '02-casa': 'Construímos a sala em 3D e a versêo para leitura. As duas guardam o mesmo progresso.',
-          '03-fidelidade': 'Ajustamos o forro, a pedra, os móveis e a posiçêo da câmera nas estações.',
-          '04-acabamento': 'Refinamos os materiais da sala, a iluminaçêo e a leitura das telas.',
-          '05-revisao': 'Ajustamos a caminhada pelo teclado, o mapa e a disposiçêo dos controles no celular.',
+          '02-casa': 'Construímos a sala em 3D e a versão para leitura. As duas guardam o mesmo progresso.',
+          '03-fidelidade': 'Ajustamos o forro, a pedra, os móveis e a posição da câmera nas estações.',
+          '04-acabamento': 'Refinamos os materiais da sala, a iluminação e a leitura das telas.',
+          '05-revisao': 'Ajustamos a caminhada pelo teclado, o mapa e a disposição dos controles no celular.',
           '06-revisao2': 'Acrescentamos legendas, explicações nos exercícios e ajuda para usar teclado ou toque.',
           '07-fechamento': 'Esclarecemos o que é preciso para praticar e ajustamos a chegada às estações e ao terraço.'
         };
@@ -88,8 +53,46 @@
           }
         }
       } catch {
-        document.getElementById('erro-medicoes').textContent = 'Nêo foi possível carregar as medições das rodadas.';
-      }
-    </script>
-  </body>
-</html>
+        document.getElementById('erro-medicoes').textContent = 'Não foi possível carregar as medições das rodadas.';
+      } </script> <script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body> </html> 

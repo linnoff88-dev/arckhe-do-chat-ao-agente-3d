@@ -31,7 +31,7 @@ Não mude nada ainda. Mostre o plano e espere eu dizer sim.
 
 ## Como foi construído
 
-Nei, do ARCKHÉ AI, pediu para partir de um evento 3D anterior, a [Imersão Jarvis 3D](https://github.com/linnoff88-dev/imersao-jarvis-3d), e recriar a casa de pedra e madeira de um conjunto de fotos, com o conteúdo do curso "Do chat ao agente".
+Nei, do ARCKHÉ AI, pediu para partir de um evento 3D anterior, a [Imersão Jarvis 3D](https://github.com/linnoff88-dev/arckhe-imersao-jarvis-3d), e recriar a casa de pedra e madeira de um conjunto de fotos, com o conteúdo do curso "Do chat ao agente".
 
 - **Codex com GPT-6.2 Astra**, em esforço alto e pela assinatura, gerou imagens, texturas, textos e código em 9 rodadas.
 - **Claude Code** escreveu o briefing, os pedidos e os testes, conferiu o resultado em navegador real e devolveu o que não passava.
