@@ -8,8 +8,8 @@
 
 Este repositório mostra como o curso "Do chat ao agente" virou uma casa 3D de pedra e madeira, aberta no navegador. Serve para quem cria cursos ou páginas e quer ver um projeto assim por dentro. Você encontra os pedidos feitos às IAs, as respostas, os testes, as revisões, os erros e os números medidos. O curso tem 4 estações, 37 aulas e 23 exercícios. Cada sequência concluída acende um degrau e, com as 4, a porta amarela abre para o terraço. Há também uma versão sem 3D.
 
-- **Entrar na casa:** https://eventos.https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/arckhe-do-chat-ao-agente-3d/
-- **Como foi feito, no site:** https://eventos.https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/arckhe-do-chat-ao-agente-3d/processo/
+- **Entrar na casa:** https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
+- **Como foi feito, no site:** https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/processo/
 
 ## 📖 Guia
 
@@ -20,7 +20,7 @@ Guia completo: **https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/gui
 Cole este pedido em um chat de IA que consiga abrir links, junto com o link ou um arquivo do seu curso. Para a IA alterar arquivos, use o Claude Code ou o Codex na pasta do projeto.
 
 ```text
-Leia o projeto "Do Chat ao Agente 3D" em https://github.com/linnoff88-dev/arckhe-do-chat-ao-agente-3d (comece pelo README e por FALHAS.md) e veja a casa em https://eventos.https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/arckhe-do-chat-ao-agente-3d/.
+Leia o projeto "Do Chat ao Agente 3D" em https://github.com/linnoff88-dev/arckhe-do-chat-ao-agente-3d (comece pelo README e por FALHAS.md) e veja a casa em https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-3d/
 Use esse projeto só como referência. Depois olhe o meu curso ou a minha página (no link ou no arquivo que eu enviar; se você tiver acesso a uma pasta, nela) e me responda em português simples:
 1. O que aqui poderia virar lugares ou etapas, com um sinal claro de "pronto"?
 2. O que a pessoa veria mudar quando avança?
